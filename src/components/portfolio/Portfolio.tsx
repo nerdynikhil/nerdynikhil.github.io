@@ -4,7 +4,7 @@ import { Spinner } from '@/components/ui/spinner'
 import { Tweet } from 'react-tweet'
 import ProductShowcase from './ProductShowcase'
 import {
-  Wrench, Workflow, Search, Car, Image as ImageIcon, Ruler, Eraser,
+  Wrench, Search, Image as ImageIcon,
   Clock, Bell, Mic, BarChart3, Rocket, Package, Ship, Star,
   type LucideIcon,
 } from 'lucide-react'
@@ -39,12 +39,12 @@ const PROJECTS: Project[] = [
   { name: 'TileMyMac', description: 'Calm, scrolling window tiling for Mac — 360+ users', category: 'mac', icon: { src: '/images/tilemymac/logo.png' }, href: 'https://tilemymac.app/', external: true },
   { name: 'Letra', description: 'Copy any text on your screen, from videos to PDFs', category: 'mac', icon: { src: '/images/letra/logo.png' }, href: 'https://getletra.app/', external: true },
   { name: 'QuickDevTools', description: 'Free dev utilities — no signup, no nonsense', category: 'saas', icon: Wrench, href: 'https://quickdevtools.online/', external: true },
-  { name: 'EasyN8N', description: 'Self-host n8n workflows in one click', category: 'saas', icon: Workflow, href: 'https://easyn8n.online/', external: true },
+  { name: 'EasyN8N', description: 'Self-host n8n workflows in one click', category: 'saas', icon: { src: '/images/icons/easyn8n.svg' }, href: 'https://easyn8n.online/', external: true },
   { name: 'EasyClaw', description: 'Track YC companies and open roles in real time', category: 'saas', icon: Search, href: 'https://easyyclaw.cloud/', external: true },
-  { name: 'PetrolheadX', description: 'Car enthusiast community', category: 'saas', icon: Car, href: 'http://petrolheadx.autos/', external: true },
+  { name: 'PetrolheadX', description: 'Car enthusiast community', category: 'saas', icon: { src: '/images/icons/petrolheadx.png' }, href: 'http://petrolheadx.autos/', external: true },
   { name: 'Postrr', description: 'Social media post generator', category: 'saas', icon: ImageIcon, href: 'https://postrr.online/', external: true },
-  { name: 'ResizeForForms', description: 'Resize images for forms', category: 'saas', icon: Ruler, href: 'https://resizeforforms.online/', external: true },
-  { name: 'EraseMyBackground', description: 'Remove image backgrounds', category: 'saas', icon: Eraser, href: 'https://erasemybackground.online/', external: true },
+  { name: 'ResizeForForms', description: 'Resize images for forms', category: 'saas', icon: { src: '/images/icons/resizeforforms.svg' }, href: 'https://resizeforforms.online/', external: true },
+  { name: 'EraseMyBackground', description: 'Remove image backgrounds', category: 'saas', icon: { src: '/images/icons/erasemybackground.svg' }, href: 'https://erasemybackground.online/', external: true },
   { name: 'ChatterCards', description: 'AI-powered cards that kill awkward silences', category: 'ios', icon: { src: '/images/chattercards/app-icon.webp' }, href: '/chattercards', external: false },
   { name: 'LingoDuel', description: 'Language learning, but make it competitive', category: 'ios', icon: { src: '/images/lingoduel/lingoduel-logo.png' }, href: '/lingoduel', external: false },
   { name: 'Serenight', description: 'Calm mind with ambient sounds', category: 'ios', icon: { src: '/images/serenight/logo.png' }, href: '/serenight', external: false },
