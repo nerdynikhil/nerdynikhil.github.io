@@ -23,7 +23,7 @@ export default function Home() {
     <>
       <SEO
         title="Nikhil Barik — Builder of Products People Use"
-        description="Nikhil Barik (nerdynikhil) builds and ships iOS apps, SaaS tools, Chrome extensions, and AI utilities — solo, end to end. 18+ products and counting."
+        description="Nikhil Barik (nerdynikhil) builds and ships Mac apps (Toolbox, OmniNotch, TileMyMac, Letra), iOS apps, SaaS tools, Chrome extensions and AI utilities — solo, end to end. 2,900+ paying users."
         url="https://www.nerdynikhil.com/"
         jsonLd={personJsonLd}
       />

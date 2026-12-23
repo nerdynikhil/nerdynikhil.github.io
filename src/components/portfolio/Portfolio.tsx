@@ -21,7 +21,7 @@ class TweetErrorBoundary extends Component<{ children: React.ReactNode }, { hasE
   }
 }
 
-type Category = 'all' | 'saas' | 'ios' | 'chrome' | 'claude'
+type Category = 'all' | 'mac' | 'saas' | 'ios' | 'chrome' | 'claude'
 
 interface Project {
   name: string
@@ -34,7 +34,10 @@ interface Project {
 }
 
 const PROJECTS: Project[] = [
-  { name: 'OmniNotch', description: '20 menu bar tools for Mac — crossed $500 in revenue', category: 'saas', icon: { src: '/images/omninotch/logo.png' }, href: 'https://omninotch.app/', external: true, featured: true },
+  { name: 'Toolbox', description: '102 Mac tools in one app — 1,700+ users', category: 'mac', icon: { src: '/images/toolbox/logo.png' }, href: 'https://mactoolbox.app/', external: true, featured: true },
+  { name: 'OmniNotch', description: 'Turns the Mac notch into a toolbox — 780+ users', category: 'mac', icon: { src: '/images/omninotch/logo.png' }, href: 'https://omninotch.app/', external: true },
+  { name: 'TileMyMac', description: 'Calm, scrolling window tiling for Mac — 360+ users', category: 'mac', icon: { src: '/images/tilemymac/logo.png' }, href: 'https://tilemymac.app/', external: true },
+  { name: 'Letra', description: 'Copy any text on your screen, from videos to PDFs', category: 'mac', icon: { src: '/images/letra/logo.png' }, href: 'https://getletra.app/', external: true },
   { name: 'QuickDevTools', description: 'Free dev utilities — no signup, no nonsense', category: 'saas', icon: Wrench, href: 'https://quickdevtools.online/', external: true },
   { name: 'EasyN8N', description: 'Self-host n8n workflows in one click', category: 'saas', icon: Workflow, href: 'https://easyn8n.online/', external: true },
   { name: 'EasyClaw', description: 'Track YC companies and open roles in real time', category: 'saas', icon: Search, href: 'https://easyyclaw.cloud/', external: true },
@@ -59,6 +62,7 @@ const PROJECTS: Project[] = [
 
 const TABS: { id: Category; label: string }[] = [
   { id: 'all', label: 'All' },
+  { id: 'mac', label: 'Mac' },
   { id: 'saas', label: 'SaaS' },
   { id: 'ios', label: 'iOS' },
   { id: 'chrome', label: 'Chrome' },
@@ -66,6 +70,7 @@ const TABS: { id: Category; label: string }[] = [
 ]
 
 const BADGE_LABEL: Record<Exclude<Category, 'all'>, string> = {
+  mac: 'Mac',
   saas: 'SaaS',
   ios: 'iOS',
   chrome: 'Chrome',
@@ -123,7 +128,7 @@ function ProjectCard({ project }: { project: Project }) {
   const [hovered, setHovered] = useState(false)
   const [iframeLoaded, setIframeLoaded] = useState(false)
   const isImageIcon = typeof project.icon === 'object' && 'src' in project.icon
-  const showThumb = project.category === 'saas'
+  const showThumb = project.category === 'saas' || project.category === 'mac'
 
   const SCALE = 0.25
   const DISPLAY_W = 232
@@ -417,7 +422,7 @@ export default function Portfolio() {
             lineHeight: 1.6,
             textShadow: '0 1px 12px rgba(0,0,0,0.28)',
           }}>
-            Nikhil Barik designs, codes, and ships iOS apps, SaaS tools,
+            Nikhil Barik designs, codes, and ships Mac apps, iOS apps, SaaS tools,
             Chrome extensions, and AI utilities — solo, from idea to launch.
           </p>
 
@@ -484,9 +489,9 @@ export default function Portfolio() {
         <SectionHeading italic="not promises.">Proof,</SectionHeading>
         <SectionLead>
           {activeTab === 'all'
-            ? 'Every product below started as an idea and shipped to real users.'
+            ? 'Every product below started as an idea and shipped to real users — 2,900+ paying users across my Mac apps alone.'
             : `${TABS.find(t => t.id === activeTab)?.label} — built solo, shipped live.`}{' '}
-          SaaS, App Store, Chrome Web Store, and beyond.
+          Mac apps, SaaS, App Store, Chrome Web Store, and beyond.
         </SectionLead>
 
         <ProductShowcase />

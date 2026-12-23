@@ -10,7 +10,10 @@ interface Showcase {
 }
 
 const SHOWCASES: Showcase[] = [
-  { name: 'OmniNotch', tagline: '20 menu bar tools · $500+ revenue', href: 'https://omninotch.app/', img: '/images/showcase/omninotch.jpeg', featured: true },
+  { name: 'Toolbox', tagline: '102 Mac tools · 1,700+ users', href: 'https://mactoolbox.app/', img: '/images/showcase/toolbox.jpeg', featured: true },
+  { name: 'OmniNotch', tagline: 'Notch tools for Mac · 780+ users', href: 'https://omninotch.app/', img: '/images/showcase/omninotch.jpeg' },
+  { name: 'TileMyMac', tagline: 'Window tiling for Mac · 360+ users', href: 'https://tilemymac.app/', img: '/images/showcase/tilemymac.jpeg' },
+  { name: 'Letra', tagline: 'Copy any text on screen', href: 'https://getletra.app/', img: '/images/showcase/letra.jpeg' },
   { name: 'SlidesNow', tagline: 'AI slides on WhatsApp in 60s', href: 'https://slidesnow.app/', img: '/images/showcase/slidesnow.jpeg' },
   { name: 'Ablate', tagline: 'Measure if your CLAUDE.md works', href: 'https://ablatehq.com/', img: '/images/showcase/ablate.jpeg' },
   { name: 'QuickDevTools', tagline: '47 dev tools · no signup', href: 'https://quickdevtools.online/', img: '/images/showcase/quickdevtools.jpeg' },
