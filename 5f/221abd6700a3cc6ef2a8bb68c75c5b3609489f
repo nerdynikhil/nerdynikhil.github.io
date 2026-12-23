@@ -1,0 +1,23 @@
+src/components/portfolio/Portfolio.tsx
+  s_ca077b7c3ebb5e::t_1eca52bfb9a6d8 24,37-40,65,73,131,425,492,494
+src/components/portfolio/ProductShowcase.tsx
+  s_ca077b7c3ebb5e::t_fbaabc2b24b4df 13-16
+src/pages/Home.tsx
+  s_ca077b7c3ebb5e::t_fe71384961f320 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5f221abd6700a3cc6ef2a8bb68c75c5b3609489f",
+  "prompts": {},
+  "sessions": {
+    "s_ca077b7c3ebb5e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0fae642-efec-408c-a602-e55c543f78f6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nikhil Barik <nikhil.barik@telekom-digital.com>"
+    }
+  }
+}
